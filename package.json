@@ -1,0 +1,19 @@
+{
+  "name": "autopitch",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "git@github.com:Sinergia-innovacion/autopitch.git",
+  "author": "mauri <mauricioosvaldobianchi@gmail.com>",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"yarn --cwd frontend dev\" \"yarn --cwd backend dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
